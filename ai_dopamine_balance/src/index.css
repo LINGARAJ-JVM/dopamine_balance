@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* --- Sophisticated Zen Palette (HSL) --- */
+
+  /* Primary: Serene Azure */
+  --primary-h: 215;
+  --primary-s: 85%;
+  --primary-l: 50%;
+  --primary: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+  --primary-deep: hsl(var(--primary-h), var(--primary-s), 30%);
+  --primary-light: hsla(var(--primary-h), var(--primary-s), 95%, 0.8);
+
+  /* Soft Tones */
+  --zen-bg: #F8FAFF;
+  --zen-card: rgba(255, 255, 255, 0.85);
+  --zen-border: rgba(226, 232, 240, 0.6);
+  --zen-blur: blur(24px);
+
+  /* Semantic Tones */
+  --success: hsl(155, 55%, 45%);
+  --warning: hsl(38, 95%, 50%);
+  --danger: hsl(0, 80%, 60%);
+  --muted: hsl(215, 20%, 65%);
+
+  /* Neutral / Typography */
+  --text-main: #141B2D;
+  --text-dim: #4A5568;
+  --text-ghost: #A0AEC0;
+
+  /* --- Elevation & Shadows --- */
+  --shadow-zen: 0 15px 50px -15px rgba(0, 0, 0, 0.05);
+  --shadow-focus: 0 20px 60px -15px hsla(var(--primary-h), var(--primary-s), var(--primary-l), 0.15);
+
+  /* --- Typography --- */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* --- Spacing & Radii --- */
+  --radius-zen: 32px;
+  --radius-pill: 9999px;
+
+  --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Global Reset & Base --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Typography Classes --- */
+.hero-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 3.5rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--text-main);
+}
+
+.zen-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+.zen-text {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+
+/* --- Utility Classes --- */
+.glass-extreme {
+  background: var(--zen-card);
+  backdrop-filter: var(--zen-blur);
+  -webkit-backdrop-filter: var(--zen-blur);
+  border: 1px solid var(--zen-border);
+  box-shadow: var(--shadow-zen);
+}
+
+.zen-card {
+  background: white;
+  border-radius: var(--radius-zen);
+  padding: 40px;
+  box-shadow: var(--shadow-zen);
+  border: 1px solid var(--zen-border);
+  transition: var(--transition);
+}
+
+.zen-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-focus);
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- Global Elements --- */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  transition: var(--transition);
+}
+
+input,
+textarea {
+  font-family: var(--font-body);
+  outline: none;
+}
+
+/* --- Root Container --- */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

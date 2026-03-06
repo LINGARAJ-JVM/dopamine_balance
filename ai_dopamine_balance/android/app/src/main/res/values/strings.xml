@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ai_dopamine_balance</string>
+    <string name="title_activity_main">ai_dopamine_balance</string>
+    <string name="package_name">com.example.aidopamine</string>
+    <string name="custom_url_scheme">com.example.aidopamine</string>
+</resources>
